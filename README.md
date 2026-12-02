@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂宝云(BaoYun)**
 >
-> [访问官网](https://eoht.net/serve/airport/baoyun) · [查看套餐与优惠码](https://eoht.net/serve/airport/baoyun#baoyun-vpn-plans) · [查看使用规则](https://eoht.net/serve/airport/baoyun#baoyun-usage-rules) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/baoyun" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/baoyun#baoyun-vpn-plans) · [查看使用规则](https://eoht.net/serve/airport/baoyun#baoyun-usage-rules) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：福宝 ¥4/月、200GB/月，限 3 台设备同时在线；轻量特惠仅季付，¥19/季度、500GB/月，同为 3 台。
 > - **不限时流量**：一次性 ¥29 起、总计 200GB 起，流量用完即止、不按月重置，最多 3 台设备同时在线。
