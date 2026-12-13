@@ -12,8 +12,9 @@
 > <a href="https://eoht.net/serve/airport/baoyun" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/baoyun#baoyun-vpn-plans) · [查看使用规则](https://eoht.net/serve/airport/baoyun#baoyun-usage-rules) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：福宝 ¥4/月或 ¥48/年，每月 200GB。轻量特惠仅季付，¥19/季度、500GB/月，两档都限 3 台设备同时在线。
+> - **专属 8 折码**：`eoht`。
 > - **不限时流量**：一次性 ¥29 起、总计 200GB 起，流量用完即止、不按月重置，最多 3 台设备同时在线。
-> - **使用与优惠**：提供海外／中转节点与通用订阅，可导入兼容的第三方客户端；适用套餐可用 `eoht` 享 8 折。
+> - **线路与订阅**：提供海外与中转节点，支持通用订阅，可导入兼容的第三方客户端。
 >
 
 宝云(BaoYun) 的套餐页标注**全节点海外／中转支持**，提供通用订阅及多地区 Netflix 等流媒体解锁。月付从 **¥4、200GB/月**起，另有 **¥19/季度、500GB/月**的轻量特惠，以及总计 200GB、500GB、1000GB 的不限时流量包，**流量用完即止**。
